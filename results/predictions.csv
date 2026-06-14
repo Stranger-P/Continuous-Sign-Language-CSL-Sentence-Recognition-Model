@@ -1,0 +1,433 @@
+Actual,Predicted,Match,BLEU,CHRF
+He is going into the room,"you can do anything, I do not care",No,0.0,0.1474
+He is going into the room,He is going into the room,Yes,1.0,1.0
+He is going into the room,he is on the way,No,0.0523,0.1346
+I am afraid of that,I am afraid of that,Yes,1.0,1.0
+I am afraid of that,I am afraid of that,Yes,1.0,1.0
+I am afraid of that,I am afraid of that,Yes,1.0,1.0
+I am feeling bored ,this place is beautiful,No,0.0,0.0753
+I am feeling bored ,this place is beautiful,No,0.0,0.0753
+I am feeling bored ,pour some more water into the glass,No,0.0,0.1558
+You are bad,why are you disappointed,No,0.0803,0.1891
+You are bad,You are bad,Yes,0.5623,1.0
+You are bad,You are bad,Yes,0.5623,1.0
+You are bad,bring water for me,No,0.0,0.0868
+You are bad,You are good,No,0.2403,0.513
+You are good,You are good,Yes,0.5623,1.0
+You are good,how old are you,No,0.0803,0.2054
+You are good,"you can do anything, I do not care",No,0.0,0.1921
+You are good,"you can do anything, I do not care",No,0.0,0.1921
+You are good,You are good,Yes,0.5623,1.0
+You are welcome,You are welcome,Yes,0.5623,1.0
+You are welcome,i really appreciate it,No,0.0,0.099
+You are welcome,how can i help you,No,0.0,0.1293
+You are welcome,shall we go outside,No,0.0,0.1274
+You are welcome,You are welcome,Yes,0.5623,1.0
+You can do it,he is on the way,No,0.0,0.0817
+You can do it,i need water,No,0.0,0.0833
+You can do it,"you can do anything, I do not care",No,0.0587,0.4989
+You can do it,You can do it,Yes,1.0,1.0
+You can do it,what are you doing,No,0.0,0.1992
+are you free today,are you free today,Yes,1.0,1.0
+are you free today,are you free today,Yes,1.0,1.0
+are you free today,i am very happy,No,0.0,0.068
+are you free today,are you free today,Yes,1.0,1.0
+are you free today,are you free today,Yes,1.0,1.0
+are you hiding something,are you hiding something,Yes,1.0,1.0
+are you hiding something,are you hiding something,Yes,1.0,1.0
+are you hiding something,are you hiding something,Yes,1.0,1.0
+are you hiding something,are you hiding something,Yes,1.0,1.0
+are you hiding something,are you hiding something,Yes,1.0,1.0
+bring water for me,bring water for me,Yes,1.0,1.0
+bring water for me,bring water for me,Yes,1.0,1.0
+bring water for me,can you repeat that please,No,0.0,0.0856
+bring water for me,bring water for me,Yes,1.0,1.0
+bring water for me,bring water for me,Yes,1.0,1.0
+can i help you,this place is beautiful,No,0.0,0.112
+can i help you,can i help you,Yes,1.0,1.0
+can i help you,do not be stubborn,No,0.0,0.0585
+can i help you,can i help you,Yes,1.0,1.0
+can i help you,can i help you,Yes,1.0,1.0
+can i help you,can i help you,Yes,1.0,1.0
+can you repeat that please,can you repeat that please,Yes,1.0,1.0
+can you repeat that please,can you repeat that please,Yes,1.0,1.0
+can you repeat that please,how dare you,No,0.0583,0.0902
+can you repeat that please,go and sleep,No,0.0,0.0894
+can you repeat that please,this place is beautiful,No,0.0,0.1158
+can you repeat that please,can you repeat that please,Yes,1.0,1.0
+comb your hair,comb your hair,Yes,0.5623,1.0
+comb your hair,comb your hair,Yes,0.5623,1.0
+comb your hair,comb your hair,Yes,0.5623,1.0
+comb your hair,comb your hair,Yes,0.5623,1.0
+comb your hair,comb your hair,Yes,0.5623,1.0
+comb your hair,comb your hair,Yes,0.5623,1.0
+congratulations,bring water for me,No,0.0,0.1016
+congratulations,congratulations,Yes,0.1778,1.0
+congratulations,congratulations,Yes,0.1778,1.0
+congratulations,congratulations,Yes,0.1778,1.0
+congratulations,congratulations,Yes,0.1778,1.0
+congratulations,do not make me angry,No,0.0,0.1475
+could you please talk slower,do me a favour,No,0.0,0.0741
+could you please talk slower,could you please talk slower,Yes,1.0,1.0
+could you please talk slower,could you please talk slower,Yes,1.0,1.0
+could you please talk slower,could you please talk slower,Yes,1.0,1.0
+could you please talk slower,could you please talk slower,Yes,1.0,1.0
+could you please talk slower,could you please talk slower,Yes,1.0,1.0
+do me a favour,do me a favour,Yes,1.0,1.0
+do me a favour,do me a favour,Yes,1.0,1.0
+do me a favour,he is my friend,No,0.0,0.0751
+do me a favour,do me a favour,Yes,1.0,1.0
+do me a favour,how can i help you,No,0.0,0.0899
+do me a favour,do me a favour,Yes,1.0,1.0
+do not abuse him,do not abuse him,Yes,1.0,1.0
+do not abuse him,do not abuse him,Yes,1.0,1.0
+do not abuse him,do not abuse him,Yes,1.0,1.0
+do not abuse him,do not abuse him,Yes,1.0,1.0
+do not abuse him,do not abuse him,Yes,1.0,1.0
+do not abuse him,do not be stubborn,No,0.1699,0.2637
+do not be stubborn,do not abuse him,No,0.1699,0.2324
+do not be stubborn,do not abuse him,No,0.1699,0.2324
+do not be stubborn,do not be stubborn,Yes,1.0,1.0
+do not be stubborn,do not be stubborn,Yes,1.0,1.0
+do not be stubborn,do not hurt me,No,0.1699,0.2359
+do not be stubborn,do not be stubborn,Yes,1.0,1.0
+do not be stubborn,do not make me angry,No,0.1136,0.2163
+do not be stubborn,do not be stubborn,Yes,1.0,1.0
+do not hurt me,do me a favour,No,0.0955,0.1561
+do not hurt me,do not hurt me,Yes,1.0,1.0
+do not hurt me,do not hurt me,Yes,1.0,1.0
+do not hurt me,do not hurt me,Yes,1.0,1.0
+do not hurt me,do not worry,No,0.1722,0.2816
+do not hurt me,do me a favour,No,0.0955,0.1561
+do not make me angry,i do not agree,No,0.1323,0.2432
+do not make me angry,do not make me angry,Yes,1.0,1.0
+do not make me angry,do not make me angry,Yes,1.0,1.0
+do not make me angry,do not make me angry,Yes,1.0,1.0
+do not make me angry,do not be stubborn,No,0.1323,0.2044
+do not make me angry,what do you think,No,0.0626,0.0956
+do not take it to the heart,can i help you,No,0.0,0.0588
+do not take it to the heart,do not be stubborn,No,0.0803,0.1644
+do not take it to the heart,do not take it to the heart,Yes,1.0,1.0
+do not take it to the heart,do not take it to the heart,Yes,1.0,1.0
+do not take it to the heart,do not be stubborn,No,0.0803,0.1644
+do not worry,do not worry,Yes,0.5623,1.0
+do not worry,do not worry,Yes,0.5623,1.0
+do not worry,do not worry,Yes,0.5623,1.0
+do not worry,do not hurt me,No,0.1699,0.3083
+do not worry,do you need something,No,0.0803,0.125
+do you need something,do you need something,Yes,1.0,1.0
+do you need something,do you need something,Yes,1.0,1.0
+do you need something,do not take it to the heart,No,0.033,0.1194
+go and sleep,go and sleep,Yes,0.5623,1.0
+go and sleep,do you need something,No,0.0,0.142
+go and sleep,my name is xxxxxx,No,0.0,0.0641
+had your food,had your food,Yes,0.5623,1.0
+had your food,had your food,Yes,0.5623,1.0
+had your food,he came by train,No,0.0,0.0595
+he came by train,he came by train,Yes,1.0,1.0
+he came by train,he came by train,Yes,1.0,1.0
+he came by train,he came by train,Yes,1.0,1.0
+he is my friend,i was stopped by someone,No,0.0,0.1042
+he is my friend,he is my friend,Yes,1.0,1.0
+he is on the way,he is on the way,Yes,1.0,1.0
+he is on the way,i am not really sure,No,0.0,0.121
+he is on the way,i am not really sure,No,0.0,0.121
+he she is my friend,how are things,No,0.0,0.0794
+he she is my friend,he would be coming today,No,0.0537,0.0975
+he she is my friend,go and sleep,No,0.0,0.0698
+he would be coming today,he would be coming today,Yes,1.0,1.0
+he would be coming today,can you repeat that please,No,0.0,0.0994
+he would be coming today,can i help you,No,0.0,0.1057
+help me,help me,Yes,0.3162,1.0
+help me,help me,Yes,0.3162,1.0
+help me,help me,Yes,0.3162,1.0
+help me,help me,Yes,0.3162,1.0
+help me,help me,Yes,0.3162,1.0
+hi how are you,hi how are you,Yes,1.0,1.0
+hi how are you,hi how are you,Yes,1.0,1.0
+hi how are you,hi how are you,Yes,1.0,1.0
+hi how are you,can you repeat that please,No,0.0537,0.158
+hi how are you,hi how are you,Yes,1.0,1.0
+how are things,can you repeat that please,No,0.0,0.1303
+how are things,do not abuse him,No,0.0,0.1252
+how are things,how are things,Yes,0.5623,1.0
+how are things,what do you think,No,0.0,0.2047
+how are things,how are things,Yes,0.5623,1.0
+how can i help you,how can i help you,Yes,1.0,1.0
+how can i help you,how can i help you,Yes,1.0,1.0
+how can i help you,what do you do,No,0.0626,0.1256
+how can i help you,how can i help you,Yes,1.0,1.0
+how can i help you,how can i help you,Yes,1.0,1.0
+how can i trust you,how can i trust you,Yes,1.0,1.0
+how can i trust you,how can i trust you,Yes,1.0,1.0
+how can i trust you,how old are you,No,0.0744,0.1656
+how can i trust you,do you need something,No,0.0626,0.1339
+how can i trust you,how can i trust you,Yes,1.0,1.0
+how dare you,how dare you,Yes,0.5623,1.0
+how dare you,how dare you,Yes,0.5623,1.0
+how dare you,what do you want to become,No,0.0408,0.1865
+how dare you,how dare you,Yes,0.5623,1.0
+how dare you,how dare you,Yes,0.5623,1.0
+how old are you,can you repeat that please,No,0.0537,0.1594
+how old are you,how old are you,Yes,1.0,1.0
+how old are you,what do you want to become,No,0.0408,0.1725
+i am (age),i am (age),Yes,0.5623,1.0
+i am (age),i am (age),Yes,0.5623,1.0
+i am (age),i am (age),Yes,0.5623,1.0
+i am bored,how dare you,No,0.0,0.1248
+i am bored,i am bored,Yes,0.5623,1.0
+i am cold,i am cold,Yes,0.5623,1.0
+i am cold,i need water,No,0.1136,0.0685
+i am crying,i am so sorry to hear that,No,0.0699,0.158
+i am crying,i can not help you there,No,0.0408,0.1
+i am crying,i am very happy,No,0.1699,0.1727
+i am feeling cold,i am feeling cold,Yes,1.0,1.0
+i am feeling cold,i am hungry,No,0.1722,0.1162
+i am feeling cold,i am feeling cold,Yes,1.0,1.0
+i am fine thank you sir,i am fine thank you sir,Yes,1.0,1.0
+i am fine thank you sir,i am fine thank you sir,Yes,1.0,1.0
+i am fine thank you sir,what do you think,No,0.0487,0.1562
+i am fine thank you sir,i am hungry,No,0.0884,0.1097
+i am fine thank you sir,i am really grateful,No,0.1031,0.1233
+i am hungry,i am hungry,Yes,0.5623,1.0
+i am hungry,i am hungry,Yes,0.5623,1.0
+i am hungry,i am hungry,Yes,0.5623,1.0
+i am hungry,I am feeling bored ,No,0.0803,0.1429
+i am hungry,i am not really sure,No,0.1136,0.1802
+i am in dilemma,i am not really sure,No,0.1136,0.1394
+i am in dilemma,You can do it,No,0.0,0.0719
+i am in dilemma what to do,i am in dilemma what to do,Yes,1.0,1.0
+i am in dilemma what to do,i am in dilemma what to do,Yes,1.0,1.0
+i am in dilemma what to do,i am fine thank you sir,No,0.0731,0.1374
+i am not really sure,tell me truth,No,0.0,0.109
+i am not really sure,how are things,No,0.0,0.0969
+i am not really sure,how are things,No,0.0,0.0969
+i am really grateful,i am really grateful,Yes,1.0,1.0
+i am really grateful,do not abuse him,No,0.0,0.0602
+i am really grateful,he is on the way,No,0.0,0.0606
+i am sitting in the class,i am sitting in the class,Yes,1.0,1.0
+i am sitting in the class,i am tired,No,0.0884,0.0912
+i am sitting in the class,i am sitting in the class,Yes,1.0,1.0
+i am so sorry to hear that,i am so sorry to hear that,Yes,1.0,1.0
+i am so sorry to hear that,i am so sorry to hear that,Yes,1.0,1.0
+i am so sorry to hear that,i am so sorry to hear that,Yes,1.0,1.0
+i am suffering from fever,i am suffering from fever,Yes,1.0,1.0
+i am suffering from fever,he would be coming today,No,0.0,0.1057
+i am suffering from fever,i can not help you there,No,0.0408,0.0805
+i am tired,i am tired,Yes,0.5623,1.0
+i am tired,how can i help you,No,0.0537,0.0581
+i am tired,i am tired,Yes,0.5623,1.0
+i am very happy,i am very happy,Yes,1.0,1.0
+i am very happy,i am very happy,Yes,1.0,1.0
+i am very happy,i am tired,No,0.1722,0.1206
+i can not help you there,i can not help you there,Yes,1.0,1.0
+i can not help you there,i am suffering from fever,No,0.044,0.0873
+i can not help you there,i am feeling cold,No,0.0487,0.0816
+i do not agree,i can not help you there,No,0.0485,0.1904
+i do not agree,i do not agree,Yes,1.0,1.0
+i do not agree,i do not agree,Yes,1.0,1.0
+i do not agree,i do not mean it,No,0.2659,0.4119
+i do not agree,i do not agree,Yes,1.0,1.0
+i do not agree,i can not help you there,No,0.0485,0.1904
+i do not like it,i do not like it,Yes,1.0,1.0
+i do not like it,i do not like it,Yes,1.0,1.0
+i do not like it,i do not like it,Yes,1.0,1.0
+i do not mean it,i do not mean it,Yes,1.0,1.0
+i do not mean it,He is going into the room,No,0.0,0.1443
+i do not mean it,i do not mean it,Yes,1.0,1.0
+i do not mind it,i do not mind it,Yes,1.0,1.0
+i do not mind it,let him take time,No,0.0,0.0683
+i dont agree,i do not agree,No,0.0955,0.6162
+i dont agree,i do not agree,No,0.0955,0.6162
+i enjoyed a lot,i enjoyed a lot,Yes,1.0,1.0
+i enjoyed a lot,i enjoyed a lot,Yes,1.0,1.0
+i enjoyed a lot,i enjoyed a lot,Yes,1.0,1.0
+i enjoyed a lot,i enjoyed a lot,Yes,1.0,1.0
+i enjoyed a lot,i am sitting in the class,No,0.0408,0.0781
+i got hurt,i got hurt,Yes,0.5623,1.0
+i got hurt,i got hurt,Yes,0.5623,1.0
+i got hurt,i got hurt,Yes,0.5623,1.0
+i got hurt,i got hurt,Yes,0.5623,1.0
+i got hurt,i got hurt,Yes,0.5623,1.0
+i like you i love you,i like you i love you,Yes,1.0,1.0
+i like you i love you,i need water,No,0.0418,0.0325
+i like you i love you,i am suffering from fever,No,0.044,0.0815
+i love you,i love you,Yes,0.5623,1.0
+i love you,i love you,Yes,0.5623,1.0
+i need water,i need water,Yes,0.5623,1.0
+i need water,i need water,Yes,0.5623,1.0
+i need water,who are you,No,0.0,0.0673
+i need water,i got hurt,No,0.1136,0.051
+i need water,i need water,Yes,0.5623,1.0
+i promise,i promise,Yes,0.3162,1.0
+i promise,i promise,Yes,0.3162,1.0
+i promise,i got hurt,No,0.1136,0.0625
+i promise,i got hurt,No,0.1136,0.0625
+i promise,You can do it,No,0.0,0.0407
+i really appreciate it,i really appreciate it,Yes,1.0,1.0
+i really appreciate it,i really appreciate it,Yes,1.0,1.0
+i really appreciate it,i am suffering from fever,No,0.0537,0.0786
+i really appreciate it,i really appreciate it,Yes,1.0,1.0
+i really appreciate it,i really appreciate it,Yes,1.0,1.0
+i somehow got to know about it,i somehow got to know about it,Yes,1.0,1.0
+i somehow got to know about it,nice to meet you,No,0.038,0.1039
+i somehow got to know about it,i somehow got to know about it,Yes,1.0,1.0
+i somehow got to know about it,i am (age),No,0.03,0.0372
+i somehow got to know about it,i promise,No,0.0123,0.0602
+i was stopped by someone,i was stopped by someone,Yes,1.0,1.0
+i was stopped by someone,i was stopped by someone,Yes,1.0,1.0
+i was stopped by someone,do not abuse him,No,0.0,0.1041
+i was stopped by someone,i was stopped by someone,Yes,1.0,1.0
+i was stopped by someone,it does not make any difference to me,No,0.0,0.1449
+it does not make any difference to me,it does not make any difference to me,Yes,1.0,1.0
+it does not make any difference to me,it does not make any difference to me,Yes,1.0,1.0
+it does not make any difference to me,it does not make any difference to me,Yes,1.0,1.0
+it does not make any difference to me,it does not make any difference to me,Yes,1.0,1.0
+it does not make any difference to me,nice to meet you,No,0.0296,0.1672
+it was nice chatting with you,let him take time,No,0.0,0.0731
+it was nice chatting with you,it does not make any difference to me,No,0.0278,0.116
+it was nice chatting with you,it was nice chatting with you,Yes,1.0,1.0
+it was nice chatting with you,i promise,No,0.0,0.0372
+it was nice chatting with you,nice to meet you,No,0.058,0.1359
+let him take time,let him take time,Yes,1.0,1.0
+let him take time,let him take time,Yes,1.0,1.0
+let him take time,let him take time,Yes,1.0,1.0
+let him take time,let him take time,Yes,1.0,1.0
+let him take time,it does not make any difference to me,No,0.0,0.1861
+my name is xxxxxx,my name is xxxxxx,Yes,1.0,1.0
+my name is xxxxxx,my name is xxxxxx,Yes,1.0,1.0
+my name is xxxxxx,speak softly,No,0.0,0.0487
+my name is xxxxxx,my name is xxxxxx,Yes,1.0,1.0
+my name is xxxxxx,my name is xxxxxx,Yes,1.0,1.0
+nice to meet you,nice to meet you,Yes,1.0,1.0
+nice to meet you,nice to meet you,Yes,1.0,1.0
+nice to meet you,no need to worry dont worry,No,0.0408,0.1218
+nice to meet you,nice to meet you,Yes,1.0,1.0
+nice to meet you,nice to meet you,Yes,1.0,1.0
+no need to worry dont worry,no need to worry dont worry,Yes,1.0,1.0
+no need to worry dont worry,no need to worry dont worry,Yes,1.0,1.0
+no need to worry dont worry,no need to worry dont worry,Yes,1.0,1.0
+no need to worry dont worry,no need to worry dont worry,Yes,1.0,1.0
+no need to worry dont worry,no need to worry dont worry,Yes,1.0,1.0
+now onwards he will never hurt you,now onwards he will never hurt you,Yes,1.0,1.0
+now onwards he will never hurt you,now onwards he will never hurt you,Yes,1.0,1.0
+now onwards he will never hurt you,now onwards he will never hurt you,Yes,1.0,1.0
+now onwards he will never hurt you,now onwards he will never hurt you,Yes,1.0,1.0
+now onwards he will never hurt you,now onwards he will never hurt you,Yes,1.0,1.0
+pour some more water into the glass,pour some more water into the glass,Yes,1.0,1.0
+pour some more water into the glass,pour some more water into the glass,Yes,1.0,1.0
+pour some more water into the glass,pour some more water into the glass,Yes,1.0,1.0
+pour some more water into the glass,pour some more water into the glass,Yes,1.0,1.0
+pour some more water into the glass,pour some more water into the glass,Yes,1.0,1.0
+prepare the bed,prepare the bed,Yes,0.5623,1.0
+prepare the bed,prepare the bed,Yes,0.5623,1.0
+prepare the bed,prepare the bed,Yes,0.5623,1.0
+prepare the bed,prepare the bed,Yes,0.5623,1.0
+prepare the bed,now onwards he will never hurt you,No,0.0,0.1281
+serve the food,serve the food,Yes,0.5623,1.0
+serve the food,serve the food,Yes,0.5623,1.0
+serve the food,serve the food,Yes,0.5623,1.0
+serve the food,my name is xxxxxx,No,0.0,0.0273
+serve the food,can you repeat that please,No,0.0,0.1303
+shall we go outside,shall we go outside,Yes,1.0,1.0
+shall we go outside,it does not make any difference to me,No,0.0,0.0862
+shall we go outside,what do you think,No,0.0,0.1408
+shall we go outside,are you free today,No,0.0,0.095
+shall we go outside,shall we go outside,Yes,1.0,1.0
+speak softly,do not be stubborn,No,0.0,0.0585
+speak softly,that is so kind of you,No,0.0,0.1464
+speak softly,speak softly,Yes,0.3162,1.0
+take care of yourself,take care of yourself,Yes,1.0,1.0
+take care of yourself,congratulations,No,0.0,0.0942
+take care of yourself,take care of yourself,Yes,1.0,1.0
+tell me truth,tell me truth,Yes,0.5623,1.0
+tell me truth,tell me truth,Yes,0.5623,1.0
+tell me truth,when will the train leave,No,0.0,0.1884
+thank you so much,thank you so much,Yes,1.0,1.0
+thank you so much,shall we go outside,No,0.0,0.1074
+thank you so much,thank you so much,Yes,1.0,1.0
+that is so kind of you,that is so kind of you,Yes,1.0,1.0
+that is so kind of you,that is so kind of you,Yes,1.0,1.0
+that is so kind of you,that is so kind of you,Yes,1.0,1.0
+this place is beautiful,this place is beautiful,Yes,1.0,1.0
+this place is beautiful,this place is beautiful,Yes,1.0,1.0
+this place is beautiful,this place is beautiful,Yes,1.0,1.0
+try to understand,he is on the way,No,0.0,0.0794
+try to understand,try to understand,Yes,0.5623,1.0
+try to understand,this place is beautiful,No,0.0,0.0645
+turn on light turn off light,You are bad,No,0.0,0.0231
+turn on light turn off light,bring water for me,No,0.0,0.0601
+turn on light turn off light,turn on light turn off light,Yes,1.0,1.0
+we are all with you,we are all with you,Yes,1.0,1.0
+we are all with you,wear the shirt,No,0.0,0.1799
+we are all with you,we are all with you,Yes,1.0,1.0
+wear the shirt,wear the shirt,Yes,0.5623,1.0
+wear the shirt,it was nice chatting with you,No,0.0,0.1273
+wear the shirt,wear the shirt,Yes,0.5623,1.0
+what are you doing,what are you doing,Yes,1.0,1.0
+what are you doing,what are you doing,Yes,1.0,1.0
+what are you doing,what are you doing,Yes,1.0,1.0
+what did you tell him,what did you tell him,Yes,1.0,1.0
+what did you tell him,what did you tell him,Yes,1.0,1.0
+what did you tell him,what did you tell him,Yes,1.0,1.0
+what do you do,what do you do,Yes,1.0,1.0
+what do you do,i am really grateful,No,0.0,0.0732
+what do you do,what do you do,Yes,1.0,1.0
+what do you think,what do you want to become,No,0.2021,0.546
+what do you think,what do you do,No,0.3976,0.5702
+what do you think,what do you think,Yes,1.0,1.0
+what do you want to become,what do you want to become,Yes,1.0,1.0
+what do you want to become,why are you disappointed,No,0.0487,0.1453
+what do you want to become,what do you think,No,0.2412,0.3757
+what happened,i somehow got to know about it,No,0.0,0.0758
+what happened,how can i trust you,No,0.0,0.0678
+what happened,do you need something,No,0.0,0.1225
+what have you planned for your career,i do not agree,No,0.0,0.0698
+what have you planned for your career,how can i help you,No,0.036,0.1036
+what have you planned for your career,do not worry,No,0.0,0.0696
+what is your phone number,what is your phone number,Yes,1.0,1.0
+what is your phone number,what is your phone number,Yes,1.0,1.0
+what is your phone number,why are you crying,No,0.0,0.1247
+what you want,You are bad,No,0.0,0.0787
+what you want,i can not help you there,No,0.0408,0.1763
+what you want,take care of yourself,No,0.0,0.1338
+when will the train leave,when will the train leave,Yes,1.0,1.0
+when will the train leave,when will the train leave,Yes,1.0,1.0
+when will the train leave,i am in dilemma what to do,No,0.0,0.1212
+where are you from,where are you from,Yes,1.0,1.0
+where are you from,where are you from,Yes,1.0,1.0
+where are you from,where are you from,Yes,1.0,1.0
+which collegeschool are you from,which collegeschool are you from,Yes,1.0,1.0
+which collegeschool are you from,which collegeschool are you from,Yes,1.0,1.0
+which school college are you from,which school college are you from,Yes,1.0,1.0
+which school college are you from,which school college are you from,Yes,1.0,1.0
+who are you,who are you,Yes,0.5623,1.0
+who are you,who are you,Yes,0.5623,1.0
+who are you,who are you,Yes,0.5623,1.0
+who are you,which school college are you from,No,0.0863,0.4702
+who are you,who are you,Yes,0.5623,1.0
+why are you angry,why are you angry,Yes,1.0,1.0
+why are you angry,why are you angry,Yes,1.0,1.0
+why are you angry,why are you angry,Yes,1.0,1.0
+why are you angry,why are you angry,Yes,1.0,1.0
+why are you angry,which collegeschool are you from,No,0.1136,0.313
+why are you crying,what are you doing,No,0.1699,0.3702
+why are you crying,why are you disappointed,No,0.3976,0.5201
+why are you crying,why are you crying,Yes,1.0,1.0
+why are you crying,why are you crying,Yes,1.0,1.0
+why are you crying,why are you crying,Yes,1.0,1.0
+why are you disappointed,why are you disappointed,Yes,1.0,1.0
+why are you disappointed,why are you disappointed,Yes,1.0,1.0
+why are you disappointed,why are you disappointed,Yes,1.0,1.0
+why are you disappointed,are you free today,No,0.1699,0.2371
+why are you disappointed,why are you disappointed,Yes,1.0,1.0
+"you can do anything, I do not care","you can do anything, I do not care",Yes,1.0,1.0
+"you can do anything, I do not care","you can do anything, I do not care",Yes,1.0,1.0
+"you can do anything, I do not care","you can do anything, I do not care",Yes,1.0,1.0
+"you can do anything, I do not care","you can do anything, I do not care",Yes,1.0,1.0
+"you can do anything, I do not care","you can do anything, I do not care",Yes,1.0,1.0
+"you need medicine , take this one",i am very happy,No,0.0,0.0392
+"you need medicine , take this one","you need medicine , take this one",Yes,1.0,1.0
+"you need medicine , take this one",serve the food,No,0.0,0.0795
+"you need medicine , take this one",You are bad,No,0.0,0.04
+"you need medicine , take this one","you need medicine , take this one",Yes,1.0,1.0

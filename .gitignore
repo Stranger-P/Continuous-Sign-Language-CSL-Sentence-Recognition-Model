@@ -1,0 +1,37 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+
+# Data - Ignoring large datasets
+data/raw_videos/
+data/keypoints/
+# processed_keypoints is ~517MB. 
+# GitHub recommends keeping repositories under 1GB and files under 100MB.
+data/processed_keypoints/
+
+# Models - Large binary files
+models/*.pth
+models/last_checkpoint.pth
+
+# Debug and Visualizations
+VISUALIZATIONS_DEBUG/
+.qodo/
+
+# Notebooks
+.ipynb_checkpoints
+
+# Results - Optional: Keep if you want to share metrics/plots
+# results/
+
+# Environment
+.env
+venv/
+env/
+.python-version
